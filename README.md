@@ -1,7 +1,8 @@
 ## Hi I am Finn 
 
 Linux Enthusiast 🐧
-Currently Focuses on ViaFabricPlusPeaks which is an opensource fork of ViaFabricPlus with better bedrock support e.g LAN worlds and realms 
+
+Currently Focused on ViaFabricPlusPeaks which is an opensource fork of ViaFabricPlus with better bedrock support e.g LAN worlds and realms 
 https://github.com/peaks2000/viafabricpluspeaks
 
 ## Roman Catholic ✝️🇻🇦
