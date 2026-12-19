@@ -12,8 +12,8 @@ https://github.com/peaks2000/viafabricpluspeaks
 
 
 ## I love all of these
-[![My Skills](https://skillicons.dev/icons?i=linux,docker,java,html,css,javascript,python,androidstudio,apple,vim,vscode,raspberrypi)](https://skillicons.dev)
-
+[![My Skills](https://skillicons.dev/icons?i=linux,docker,java,html,css,javascript,python,androidstudio,apple,vim,vscode,raspberrypi,rust)](https://skillicons.dev)
+My main trick is Java
 
 Please do not take any of my projects seriously I am only 15 and just make them for fun!
 <h2>https://Peaks2000.com</h2>
