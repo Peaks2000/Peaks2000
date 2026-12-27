@@ -8,8 +8,7 @@ https://github.com/peaks2000/viafabricpluspeaks
 
 I also contribute to ViaBedrock(upstream), ViaVersion and ViaLegacy :D
 
-## Roman Catholic ✝️🇻🇦
-# Jesus Christ is LORD
+## Roman Catholic ✝️🇻🇦 Jesus Christ is LORD
 
 
 ## I love all of these
